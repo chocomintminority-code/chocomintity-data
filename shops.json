@@ -1,0 +1,850 @@
+{
+  "version": 1,
+  "generatedOn": "2026-11-25",
+  "attribution": {
+    "openpoi": "https://openpoiapi.com/attribution.html",
+    "tiles": "https://maps.gsi.go.jp/development/ichiran.html"
+  },
+  "shops": [
+    {
+      "id": "jotohakurai",
+      "name": "上糖舶来",
+      "address": "東京都港区白金台4-13-10 インディゴハウス1F",
+      "area": "白金台",
+      "prefecture": "東京都",
+      "lat": 35.638429,
+      "lng": 139.72553,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://jotohakurai.thebase.in/law",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "上糖舶来"
+        },
+        "key": "overture|上糖舶来|東京都港区白金台４丁目１３−１０",
+        "matchedName": "上糖舶来",
+        "matchedAddress": "東京都港区白金台４丁目１３−１０",
+        "source": "overture",
+        "licenses": [
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org"
+        ],
+        "sourceUpdatedAt": "2026-09-14",
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 8,
+        "note": null
+      }
+    },
+    {
+      "id": "erica",
+      "name": "ショコラティエ・エリカ",
+      "address": "東京都港区白金台4-6-43",
+      "area": "白金台",
+      "prefecture": "東京都",
+      "lat": 35.641304,
+      "lng": 139.722511,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://www.erica.co.jp/",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/suggest",
+        "query": {
+          "q": "ショコラティエ エリカ"
+        },
+        "key": "overture|ショコラティエ エリカ|東京都港区白金台４丁目６−４３",
+        "matchedName": "ショコラティエ エリカ",
+        "matchedAddress": "東京都港区白金台４丁目６−４３",
+        "source": "overture",
+        "licenses": [
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org"
+        ],
+        "sourceUpdatedAt": null,
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 132,
+        "note": null
+      }
+    },
+    {
+      "id": "camelish",
+      "name": "GALLERY&CAFE CAMELISH",
+      "address": "東京都港区西麻布1-3-6 アゼリアビル1F",
+      "area": "西麻布",
+      "prefecture": "東京都",
+      "lat": 35.66202,
+      "lng": 139.727503,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://camelish.thebase.in/law",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "Camelish"
+        },
+        "key": "overture|Gallery and Cafe Camelish|東京都港区Nishiazabu, 1 Chome−3−6 1F",
+        "matchedName": "Gallery and Cafe Camelish",
+        "matchedAddress": "東京都港区Nishiazabu, 1 Chome−3−6 1F",
+        "source": "overture",
+        "licenses": [
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org"
+        ],
+        "sourceUpdatedAt": "2026-09-14",
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 73,
+        "note": null
+      }
+    },
+    {
+      "id": "coffeetoast",
+      "name": "COFFEE AND TOAST",
+      "address": "東京都世田谷区三軒茶屋1-5-16",
+      "area": "三軒茶屋",
+      "prefecture": "東京都",
+      "lat": 35.640227,
+      "lng": 139.674933,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://www.coffeetoast.jp/en/blank-1",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "トースト",
+          "center": "139.674927,35.640228",
+          "radius": 200
+        },
+        "key": "jff|コーヒー＆トースト|東京都世田谷区三軒茶屋一丁目５番１６号 -",
+        "matchedName": "コーヒー＆トースト",
+        "matchedAddress": "東京都世田谷区三軒茶屋一丁目５番１６号 -",
+        "source": "jff",
+        "licenses": [
+          "Apache-2.0",
+          "CC BY 4.0",
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org",
+          "Overture Maps Foundation, overturemaps.org / Copyright 2024 Foursquare Labs, Inc. (https://opensource.foursquare.com/places-notice-txt/)",
+          "東京都世田谷区食品衛生営業許可施設"
+        ],
+        "sourceUpdatedAt": null,
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 1,
+        "note": null
+      }
+    },
+    {
+      "id": "cafe1001",
+      "name": "Cafe1001",
+      "address": "京都府京都市上京区泰童町288",
+      "area": "京都西陣",
+      "prefecture": "京都府",
+      "lat": 35.02643,
+      "lng": 135.744363,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://www.cafe1001kyoto.com/%E5%96%B6%E6%A5%AD%E6%99%82%E9%96%93-%E5%9C%B0%E5%9B%B3/",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/suggest",
+        "query": {
+          "q": "Cafe 1001"
+        },
+        "key": "overture|Cafe 1001|京都府京都市上京区泰童町288",
+        "matchedName": "Cafe 1001",
+        "matchedAddress": "京都府京都市上京区泰童町288",
+        "source": "overture",
+        "licenses": [
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org"
+        ],
+        "sourceUpdatedAt": null,
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 16,
+        "note": null
+      }
+    },
+    {
+      "id": "factory-takasago",
+      "name": "ベイクショップFactory（BakeShop FACTORY）",
+      "address": "東京都葛飾区高砂3-27-14",
+      "area": "葛飾・高砂",
+      "prefecture": "東京都",
+      "lat": 35.748444,
+      "lng": 139.870181,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://www.lifetokyo.jp/",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/suggest",
+        "query": {
+          "q": "BakeShop Factory"
+        },
+        "key": "overture|BakeShop Factory|東京都葛飾区3 Chome-27-14 Takasago",
+        "matchedName": "BakeShop Factory",
+        "matchedAddress": "東京都葛飾区3 Chome-27-14 Takasago",
+        "source": "overture",
+        "licenses": [
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org"
+        ],
+        "sourceUpdatedAt": null,
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 8,
+        "note": null
+      }
+    },
+    {
+      "id": "lovemint",
+      "name": "love MINT 本店",
+      "address": "大阪府大阪市生野区桃谷5-5-9",
+      "area": "大阪コリアタウン",
+      "prefecture": "大阪府",
+      "lat": 34.660525,
+      "lng": 135.538692,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://lovemint.simdif.com/",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "love MINT",
+          "center": "135.5305,34.6640",
+          "radius": 3000
+        },
+        "key": "jff|ｌｏｖｅ　ＭＩＮＴ|大阪府大阪市生野区桃谷５丁目５番９号",
+        "matchedName": "ｌｏｖｅ　ＭＩＮＴ",
+        "matchedAddress": "大阪府大阪市生野区桃谷５丁目５番９号",
+        "source": "jff",
+        "licenses": [
+          "CC BY 4.0",
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org",
+          "大阪市食品営業許可施設一覧"
+        ],
+        "sourceUpdatedAt": null,
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 2,
+        "note": null
+      }
+    },
+    {
+      "id": "lastmint",
+      "name": "Sapporo Pancake LAST MINT",
+      "address": "北海道札幌市中央区南2条西3丁目12-2 トミイビルNo.37 2F",
+      "area": "札幌",
+      "prefecture": "北海道",
+      "lat": 43.058496,
+      "lng": 141.353792,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://ffc-mint.com/mint/",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/suggest",
+        "query": {
+          "q": "Sapporo Pancake"
+        },
+        "key": "overture|Sapporo Pancake and Parfait Last Mint|北海道札幌市中央区Minami 2 Jonishi, 3 Chome−12−2 トミイビルＮｏ．３７ 2F",
+        "matchedName": "Sapporo Pancake and Parfait Last Mint",
+        "matchedAddress": "北海道札幌市中央区Minami 2 Jonishi, 3 Chome−12−2 トミイビルＮｏ．３７ 2F",
+        "source": "overture",
+        "licenses": [
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org"
+        ],
+        "sourceUpdatedAt": null,
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 37,
+        "note": null
+      }
+    },
+    {
+      "id": "lolas-harajuku",
+      "name": "LOLA'S Cupcakes Tokyo 原宿本店",
+      "address": "東京都渋谷区神宮前1-10-37 カスケード原宿2F",
+      "area": "原宿",
+      "prefecture": "東京都",
+      "lat": 35.670254,
+      "lng": 139.70382,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://lolascupcakes.co.jp/",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "LOLA'S"
+        },
+        "key": "overture|LOLA'S Cupcakes|東京都渋谷区Jingumae, 1 Chome−10−37 2F",
+        "matchedName": "LOLA'S Cupcakes",
+        "matchedAddress": "東京都渋谷区Jingumae, 1 Chome−10−37 2F",
+        "source": "overture",
+        "licenses": [
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org"
+        ],
+        "sourceUpdatedAt": "2026-09-14",
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 18,
+        "note": null
+      }
+    },
+    {
+      "id": "lolas-futako",
+      "name": "LOLA'S Cupcakes Tokyo 二子玉川東急フードショー店",
+      "address": "東京都世田谷区玉川 二子玉川ライズ・ショッピングセンター B1F",
+      "area": "二子玉川",
+      "prefecture": "東京都",
+      "lat": 35.612384,
+      "lng": 139.627582,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://lolascupcakes.co.jp/",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "LOLA'S"
+        },
+        "key": "overture|LOLA'S Cupcakes Tokyo 二子玉川東急フードショー店|東京都世田谷区玉川2丁目21-1, 二子玉川ライズ・ショッピングセンタ B1 二子玉川 東急フ-ドショ-",
+        "matchedName": "LOLA'S Cupcakes Tokyo 二子玉川東急フードショー店",
+        "matchedAddress": "東京都世田谷区玉川2丁目21-1, 二子玉川ライズ・ショッピングセンタ B1 二子玉川 東急フ-ドショ-",
+        "source": "overture",
+        "licenses": [
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org"
+        ],
+        "sourceUpdatedAt": "2025-04-19",
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 414,
+        "note": null
+      }
+    },
+    {
+      "id": "lolas-yokohama",
+      "name": "LOLA'S Cupcakes Tokyo 横浜店",
+      "address": "神奈川県横浜市西区南幸1-5-1 ジョイナスB1 FOOD & TIME ISETAN YOKOHAMA",
+      "area": "横浜",
+      "prefecture": "神奈川県",
+      "lat": 35.463662,
+      "lng": 139.620024,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://lolascupcakes.co.jp/",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "ローラズ",
+          "center": "139.6222,35.4660",
+          "radius": 2000
+        },
+        "key": "jff|ローラズ・カップケーキ 東京 横浜店|神奈川県横浜市西区南幸1-5-1FOOD & TIME ISETAN YOKOHAMA",
+        "matchedName": "ローラズ・カップケーキ 東京 横浜店",
+        "matchedAddress": "神奈川県横浜市西区南幸1-5-1FOOD & TIME ISETAN YOKOHAMA",
+        "source": "jff",
+        "licenses": [
+          "公共データ利用規約（第1.0版, PDL1.0）"
+        ],
+        "attributions": [
+          "厚生労働省 食品衛生申請等システム（オープンデータ）"
+        ],
+        "sourceUpdatedAt": null,
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 141,
+        "note": null
+      }
+    },
+    {
+      "id": "ezobolic-harajuku",
+      "name": "EZOBOLIC 東京原宿店",
+      "address": "東京都渋谷区神宮前4丁目28-18 ピノ原宿地下1階",
+      "area": "原宿",
+      "prefecture": "東京都",
+      "lat": 35.668632,
+      "lng": 139.706585,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://www.ezobolic.jp/pages/harajuku",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "エゾボリック"
+        },
+        "key": "overture|プロテイン専門店ezobolic（エゾボリック）原宿店|東京都渋谷区神宮前4丁目28-18ピノ原宿地下1F",
+        "matchedName": "プロテイン専門店ezobolic（エゾボリック）原宿店",
+        "matchedAddress": "東京都渋谷区神宮前4丁目28-18ピノ原宿地下1F",
+        "source": "overture",
+        "licenses": [
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org"
+        ],
+        "sourceUpdatedAt": "2026-09-14",
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 21,
+        "note": null
+      }
+    },
+    {
+      "id": "factory-yurakucho-popup",
+      "name": "FACTORY HOLIDAY CHOCOMINT POPUP（有楽町マルイ 1F）",
+      "address": "東京都千代田区有楽町2-7-1 有楽町マルイ 1F",
+      "area": "有楽町",
+      "prefecture": "東京都",
+      "lat": 35.67432,
+      "lng": 139.763747,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://omemie.0101.co.jp/buildings/event/yurakucho",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "有楽町マルイ"
+        },
+        "key": "overture|有楽町マルイ|東京都千代田区有楽町２丁目７−１",
+        "matchedName": "有楽町マルイ",
+        "matchedAddress": "東京都千代田区有楽町２丁目７−１",
+        "source": "overture",
+        "licenses": [
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org"
+        ],
+        "sourceUpdatedAt": "2026-09-14",
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 14,
+        "note": null
+      }
+    },
+    {
+      "id": "factory-osaka-popup",
+      "name": "FACTORY ホリデーチョコミント ポップアップ（大阪・桜川）",
+      "address": "大阪府大阪市浪速区桜川3-2-1 新桜川ビル 110",
+      "area": "大阪・桜川",
+      "prefecture": "大阪府",
+      "lat": 34.668279,
+      "lng": 135.487051,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://www.lifetokyo.jp/post/%E5%A4%A7%E9%98%AA%E3%83%81%E3%83%A7%E3%82%B3%E3%83%9F%E3%83%B3%E3%83%88%E3%83%9D%E3%83%83%E3%83%97%E3%82%A2%E3%83%83%E3%83%97%E6%B1%BA%E5%AE%9A%E3%83%BC%E3%83%BC%E3%83%BC",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "新桜川ビル"
+        },
+        "key": "jff|VIV|大阪府大阪市浪速区桜川3-2-1 新桜川ビル1階",
+        "matchedName": "VIV",
+        "matchedAddress": "大阪府大阪市浪速区桜川3-2-1 新桜川ビル1階",
+        "source": "jff",
+        "licenses": [
+          "CC BY 4.0",
+          "公共データ利用規約（第1.0版, PDL1.0）"
+        ],
+        "attributions": [
+          "厚生労働省 食品衛生申請等システム（オープンデータ）",
+          "大阪市食品営業許可施設一覧"
+        ],
+        "sourceUpdatedAt": null,
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 22,
+        "note": "建物の位置（会場そのものの記録はなし）"
+      }
+    },
+    {
+      "id": "sucreries",
+      "name": "菓子工房シュクルリ",
+      "address": "大阪府大阪市西淀川区歌島2丁目1-6 ホンダハイム1F",
+      "area": "大阪・西淀川",
+      "prefecture": "大阪府",
+      "lat": 34.713259,
+      "lng": 135.463988,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://sucreries.net/shop/",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "シュクルリ"
+        },
+        "key": "jff|菓子工房シュクルリ|大阪府大阪市西淀川区歌島２－１－６ ホンダハイム１F",
+        "matchedName": "菓子工房シュクルリ",
+        "matchedAddress": "大阪府大阪市西淀川区歌島２－１－６ ホンダハイム１F",
+        "source": "jff",
+        "licenses": [
+          "CC BY 4.0",
+          "公共データ利用規約（第1.0版, PDL1.0）"
+        ],
+        "attributions": [
+          "厚生労働省 食品衛生申請等システム（オープンデータ）",
+          "大阪市食品営業許可施設一覧"
+        ],
+        "sourceUpdatedAt": null,
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 12,
+        "note": null
+      }
+    },
+    {
+      "id": "ezobolic-sapporo",
+      "name": "EZOBOLIC 札幌店",
+      "address": "北海道札幌市中央区南1条西4丁目20-1 ビッグタワー大通公園1階",
+      "area": "札幌",
+      "prefecture": "北海道",
+      "lat": 43.059072,
+      "lng": 141.351363,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://www.ezobolic.jp/account/register",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "EZOBOLIC"
+        },
+        "key": "jff|ｅｚｏｂｏｌｉｃ札幌|北海道札幌市中央区南１条西４丁目２０－１ビッグタワー大通公園１Ｆ",
+        "matchedName": "ｅｚｏｂｏｌｉｃ札幌",
+        "matchedAddress": "北海道札幌市中央区南１条西４丁目２０－１ビッグタワー大通公園１Ｆ",
+        "source": "jff",
+        "licenses": [
+          "CC BY 4.0",
+          "公共データ利用規約（第1.0版, PDL1.0）"
+        ],
+        "attributions": [
+          "厚生労働省 食品衛生申請等システム（オープンデータ）",
+          "札幌市食品営業許可施設一覧"
+        ],
+        "sourceUpdatedAt": null,
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 16,
+        "note": null
+      }
+    },
+    {
+      "id": "hakkado-honten",
+      "name": "きたミントファクトリー 薄荷堂（HAKKA'DO）本店",
+      "address": "北海道北見市卸町1丁目7-3",
+      "area": "北見",
+      "prefecture": "北海道",
+      "lat": 43.805032,
+      "lng": 143.837543,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://hakka.be/company/outline/",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "薄荷堂",
+          "center": "143.837875,43.804996",
+          "radius": 1500
+        },
+        "key": "jff|薄荷堂レストラン|北海道北見市卸町1丁目7番地3",
+        "matchedName": "薄荷堂レストラン",
+        "matchedAddress": "北海道北見市卸町1丁目7番地3",
+        "source": "jff",
+        "licenses": [
+          "公共データ利用規約（第1.0版, PDL1.0）"
+        ],
+        "attributions": [
+          "厚生労働省 食品衛生申請等システム（オープンデータ）"
+        ],
+        "sourceUpdatedAt": null,
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 27,
+        "note": "同じ住所（北見ハッカ通商 本社）の「薄荷堂レストラン」の記録の位置"
+      }
+    },
+    {
+      "id": "hakkado-sapporo",
+      "name": "薄荷堂（HAKKA'DO）札幌店",
+      "address": "北海道札幌市中央区南1条西2丁目1-4 サンエス二番街ビル1・2階",
+      "area": "札幌",
+      "prefecture": "北海道",
+      "lat": 43.058884,
+      "lng": 141.355526,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://hakka.be/company/outline/",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/search",
+        "query": {
+          "q": "薄荷堂",
+          "center": "141.354935,43.059025",
+          "radius": 1500
+        },
+        "key": "overture|薄荷堂|北海道札幌市中央区南1条西2丁目1‐4　サンエス二番街ビル1‐2階",
+        "matchedName": "薄荷堂",
+        "matchedAddress": "北海道札幌市中央区南1条西2丁目1‐4　サンエス二番街ビル1‐2階",
+        "source": "overture",
+        "licenses": [
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org"
+        ],
+        "sourceUpdatedAt": "2026-09-14",
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 51,
+        "note": null
+      }
+    },
+    {
+      "id": "brownies-cafe",
+      "name": "Brownies Cafe",
+      "address": "東京都練馬区豊玉上1-9-10",
+      "area": "江古田",
+      "prefecture": "東京都",
+      "lat": 35.736256,
+      "lng": 139.672026,
+      "origin": "operator",
+      "verified": true,
+      "addressSource": {
+        "url": "https://www.instagram.com/p/Df_Po6pGIBJ/",
+        "checkedOn": "2026-11-25"
+      },
+      "coordSource": {
+        "provider": "OpenPOI API",
+        "endpoint": "/v1/suggest",
+        "query": {
+          "q": "Brownies"
+        },
+        "key": "overture|Brownies Cafe|東京都練馬区Toyotamakami, 1 Chome−9−10 ヴィラ江古田 1F",
+        "matchedName": "Brownies Cafe",
+        "matchedAddress": "東京都練馬区Toyotamakami, 1 Chome−9−10 ヴィラ江古田 1F",
+        "source": "overture",
+        "licenses": [
+          "CDLA-Permissive-2.0"
+        ],
+        "attributions": [
+          "Overture Maps Foundation, overturemaps.org"
+        ],
+        "sourceUpdatedAt": null,
+        "fetchedOn": "2026-11-25",
+        "gsiCheckDeviationM": 6,
+        "note": null
+      }
+    }
+  ],
+  "offers": [
+    {
+      "shopId": "jotohakurai",
+      "itemId": 105,
+      "status": "verified",
+      "note": "公式オンラインストア・店舗の菓子"
+    },
+    {
+      "shopId": "jotohakurai",
+      "itemId": 117,
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "shopId": "jotohakurai",
+      "itemId": 118,
+      "status": "verified",
+      "note": "催事（公式Instagram）"
+    },
+    {
+      "shopId": "erica",
+      "itemId": 107,
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "shopId": "camelish",
+      "itemId": 113,
+      "status": "candidate",
+      "note": "公式通販で販売。店頭での扱いは未確認"
+    },
+    {
+      "shopId": "coffeetoast",
+      "itemId": 51,
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "shopId": "cafe1001",
+      "itemId": 75,
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "shopId": "factory-takasago",
+      "itemId": 76,
+      "status": "verified",
+      "note": "店頭は無人販売。品ぞろえは公式で確認"
+    },
+    {
+      "shopId": "lovemint",
+      "itemId": 106,
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "shopId": "lastmint",
+      "itemId": 108,
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "shopId": "lolas-harajuku",
+      "itemId": 109,
+      "status": "candidate",
+      "note": "店舗ごとの品ぞろえは未確認"
+    },
+    {
+      "shopId": "lolas-futako",
+      "itemId": 109,
+      "status": "candidate",
+      "note": "店舗ごとの品ぞろえは未確認"
+    },
+    {
+      "shopId": "lolas-yokohama",
+      "itemId": 109,
+      "status": "candidate",
+      "note": "店舗ごとの品ぞろえは未確認"
+    },
+    {
+      "shopId": "ezobolic-harajuku",
+      "itemId": 43,
+      "status": "candidate",
+      "note": "店舗での扱いは未確認"
+    },
+    {
+      "shopId": "ezobolic-sapporo",
+      "itemId": 43,
+      "status": "candidate",
+      "note": "店舗での扱いは未確認"
+    },
+    {
+      "shopId": "factory-yurakucho-popup",
+      "itemId": 119,
+      "status": "verified",
+      "note": "期間限定ポップアップ（公式ブログ）"
+    },
+    {
+      "shopId": "factory-osaka-popup",
+      "itemId": 120,
+      "status": "verified",
+      "note": "期間限定ポップアップ（公式ブログ）"
+    },
+    {
+      "shopId": "sucreries",
+      "itemId": 124,
+      "status": "verified",
+      "note": "公式通販の予約。店頭受け取りあり"
+    },
+    {
+      "shopId": "hakkado-honten",
+      "itemId": 129,
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "shopId": "brownies-cafe",
+      "itemId": 130,
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "shopId": "hakkado-sapporo",
+      "itemId": 131,
+      "status": "verified",
+      "note": ""
+    },
+    {
+      "shopId": "hakkado-sapporo",
+      "itemId": 134,
+      "status": "verified",
+      "note": "ミントマカロン（〜2026-11-30）"
+    }
+  ]
+}
