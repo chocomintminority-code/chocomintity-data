@@ -6572,6 +6572,28 @@
       "usedBy": [
         "menu:129:ホットチョコミント"
       ]
+    },
+    "Glico_17ice_Chocomint_e646f2": {
+      "id": "Glico_17ice_Chocomint_e646f2",
+      "width": 800,
+      "height": 800,
+      "width600": 600,
+      "height600": 600,
+      "thumbWidth": 400,
+      "thumbHeight": 400,
+      "file": "/images/Glico_17ice_Chocomint_e646f2.webp",
+      "filename": "Glico_17ice_Chocomint_e646f2.webp",
+      "source": "https://cp.glico.com/17ice/products/img/lineup/img_stick02_02.png",
+      "rights": "他人",
+      "enabled": true,
+      "sourceNote": "江崎グリコ公式 セブンティーンアイス商品ラインアップのチョコミント画像（2026-12-16取得）。カード用に背景を付けた。",
+      "thumb": "/images/thumbs/Glico_17ice_Chocomint_e646f2.webp",
+      "file600": "/images/600/Glico_17ice_Chocomint_e646f2.webp",
+      "usedBy": [
+        "card:セブンティーンアイス（17アイス自販機）",
+        "modal:セブンティーンアイス（17アイス自販機）",
+        "menu:135:チョコミント"
+      ]
     }
   },
   "items": [
@@ -12167,6 +12189,47 @@
       "checkedOn": "2026-11-25",
       "images": [
         "Hakkado_Sapporo_Mint_Macaron_8ea5f8"
+      ]
+    },
+    {
+      "id": 135,
+      "shop": "セブンティーンアイス（17アイス自販機）",
+      "tabs": [
+        "fura"
+      ],
+      "category": "アイス",
+      "tags": [
+        "通年"
+      ],
+      "note": "グリコの自販機専用アイス「セブンティーンアイス」のチョコミント。爽やかなミントアイスにパリパリ食感のチョコチップ。設置場所は公式「17アイスMAP」で検索できます。味のラインアップは自販機ごとに異なるため、チョコミント味の有無は各設置場所でご確認ください。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://seventeenice-map.glico.com/app/"
+        },
+        {
+          "type": "web",
+          "url": "https://cp.glico.com/17ice/products/lineup.html?item=stick02"
+        }
+      ],
+      "until": null,
+      "area": "全国",
+      "mapQuery": null,
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "チョコミント",
+          "price": null,
+          "img": "Glico_17ice_Chocomint_e646f2"
+        }
+      ],
+      "cardImage": "Glico_17ice_Chocomint_e646f2",
+      "modalImage": "Glico_17ice_Chocomint_e646f2",
+      "startDate": null,
+      "endDate": null,
+      "checkedOn": "2026-12-16",
+      "images": [
+        "Glico_17ice_Chocomint_e646f2"
       ]
     }
   ],
