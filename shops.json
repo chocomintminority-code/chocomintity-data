@@ -742,7 +742,7 @@
       "shopId": "camelish",
       "itemId": 113,
       "status": "candidate",
-      "note": "公式通販で販売。店頭での扱いは未確認"
+      "note": ""
     },
     {
       "shopId": "coffeetoast",
@@ -760,7 +760,7 @@
       "shopId": "factory-takasago",
       "itemId": 76,
       "status": "verified",
-      "note": "店頭は無人販売。品ぞろえは公式で確認"
+      "note": ""
     },
     {
       "shopId": "lovemint",
@@ -778,31 +778,31 @@
       "shopId": "lolas-harajuku",
       "itemId": 109,
       "status": "candidate",
-      "note": "店舗ごとの品ぞろえは未確認"
+      "note": ""
     },
     {
       "shopId": "lolas-futako",
       "itemId": 109,
       "status": "candidate",
-      "note": "店舗ごとの品ぞろえは未確認"
+      "note": ""
     },
     {
       "shopId": "lolas-yokohama",
       "itemId": 109,
       "status": "candidate",
-      "note": "店舗ごとの品ぞろえは未確認"
+      "note": ""
     },
     {
       "shopId": "ezobolic-harajuku",
       "itemId": 43,
       "status": "candidate",
-      "note": "店舗での扱いは未確認"
+      "note": ""
     },
     {
       "shopId": "ezobolic-sapporo",
       "itemId": 43,
       "status": "candidate",
-      "note": "店舗での扱いは未確認"
+      "note": ""
     },
     {
       "shopId": "factory-yurakucho-popup",
