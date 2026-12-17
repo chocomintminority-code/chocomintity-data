@@ -12172,6 +12172,657 @@
       "images": [
         "Hakkado_Sapporo_Mint_Macaron_8ea5f8"
       ]
+    },
+    {
+      "id": 135,
+      "shop": "LUSH カップケーキ フレッシュフェイスマスク",
+      "category": "コスメ",
+      "tags": [],
+      "note": "カカオとペパーミントのフレッシュフェイスマスク。香りは「リッチなココアにフレッシュなミントを加えたチョコミントカップケーキのような香り」。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/cupcake-face-mask"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "カップケーキ フレッシュフェイスマスク",
+          "price": null,
+          "img": "LUSH_Cupcake_FaceMask_16d03e"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_Cupcake_FaceMask_16d03e",
+      "modalImage": "LUSH_Cupcake_FaceMask_16d03e",
+      "endDate": null,
+      "images": [
+        "LUSH_Cupcake_FaceMask_16d03e"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 136,
+      "shop": "LUSH みつめてハニー リップバーム",
+      "category": "コスメ",
+      "tags": [],
+      "note": "カカオ脂とペパーミント配合のリップバーム。香りは「ミントチョコレートのような香り」。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/honey-trap-lip-balm"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "みつめてハニー リップバーム",
+          "price": null,
+          "img": "LUSH_HoneyTrap_LipBalm_defefb"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_HoneyTrap_LipBalm_defefb",
+      "modalImage": "LUSH_HoneyTrap_LipBalm_defefb",
+      "endDate": null,
+      "images": [
+        "LUSH_HoneyTrap_LipBalm_defefb"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 137,
+      "shop": "LUSH パワーマスク",
+      "category": "コスメ",
+      "tags": [],
+      "note": "ペパーミント配合のフェイス＆ボディマスク。香りは「ミントチョコレートフレーバーを彷彿させるような香り」。SP（セルフプリザービング）もあります。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/mask-of-magnaminty-face-and-body-mask"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "パワーマスク",
+          "price": null,
+          "img": "LUSH_PowerMask_1dc9a8"
+        },
+        {
+          "name": "パワーマスク SP",
+          "price": null,
+          "img": "LUSH_PowerMask_1dc9a8"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_PowerMask_1dc9a8",
+      "modalImage": "LUSH_PowerMask_1dc9a8",
+      "endDate": null,
+      "images": [
+        "LUSH_PowerMask_1dc9a8"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 138,
+      "shop": "LUSH ミントフレーバー リップスクラブ",
+      "category": "コスメ",
+      "tags": [],
+      "note": "ペパーミントとバニラのリップスクラブ。「チョコミントを連想させるフレーバー」。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/mint-julips-lip-scrub"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "ミントフレーバー リップスクラブ",
+          "price": null,
+          "img": "LUSH_MintJulips_LipScrub_003ef1"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_MintJulips_LipScrub_003ef1",
+      "modalImage": "LUSH_MintJulips_LipScrub_003ef1",
+      "endDate": null,
+      "images": [
+        "LUSH_MintJulips_LipScrub_003ef1"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 139,
+      "shop": "LUSH ダーティスプリングウォッシュ",
+      "category": "ボディケア",
+      "tags": [],
+      "note": "スペアミントとメントールクリスタル配合のシャワージェル。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/dirty-springwash-shower-gel"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "ダーティスプリングウォッシュ",
+          "price": null,
+          "img": "LUSH_DirtySpringwash_c40bb7"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_DirtySpringwash_c40bb7",
+      "modalImage": "LUSH_DirtySpringwash_c40bb7",
+      "endDate": null,
+      "images": [
+        "LUSH_DirtySpringwash_c40bb7"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 140,
+      "shop": "LUSH インターギャラクティック",
+      "category": "バスボム",
+      "tags": [],
+      "note": "ペパーミント配合のバスボム。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/intergalactic-bath-bomb"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "インターギャラクティック",
+          "price": null,
+          "img": "LUSH_Intergalactic_6b3a3a"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_Intergalactic_6b3a3a",
+      "modalImage": "LUSH_Intergalactic_6b3a3a",
+      "endDate": null,
+      "images": [
+        "LUSH_Intergalactic_6b3a3a"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 141,
+      "shop": "LUSH ニュー シャンプーバー",
+      "category": "ヘアケア",
+      "tags": [],
+      "note": "ペパーミントエキス配合のシャンプーバー。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/new-shampoo-bar-2021"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "ニュー シャンプーバー",
+          "price": null,
+          "img": "LUSH_NewShampooBar_c385ac"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_NewShampooBar_c385ac",
+      "modalImage": "LUSH_NewShampooBar_c385ac",
+      "endDate": null,
+      "images": [
+        "LUSH_NewShampooBar_c385ac"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 142,
+      "shop": "LUSH Dirty ボディスプレー",
+      "category": "フレグランス",
+      "tags": [],
+      "note": "スペアミント基調のボディスプレー。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/dirty-body-spray"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "Dirty ボディスプレー",
+          "price": null,
+          "img": "LUSH_DirtyBodySpray_27f106"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_DirtyBodySpray_27f106",
+      "modalImage": "LUSH_DirtyBodySpray_27f106",
+      "endDate": null,
+      "images": [
+        "LUSH_DirtyBodySpray_27f106"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 143,
+      "shop": "LUSH クレームドマント",
+      "category": "オーラルケア",
+      "tags": [],
+      "note": "メントール、ワイルドミント、ペパーミント配合のマウスウォッシュタブ。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/creme-de-menthe-mouthwash"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "クレームドマント",
+          "price": null,
+          "img": "LUSH_CremeDeMenthe_044985"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_CremeDeMenthe_044985",
+      "modalImage": "LUSH_CremeDeMenthe_044985",
+      "endDate": null,
+      "images": [
+        "LUSH_CremeDeMenthe_044985"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 144,
+      "shop": "LUSH アウトバックメイト",
+      "category": "ボディソープ",
+      "tags": [],
+      "note": "ペパーミントとユーカリ、レモングラス配合のソープ。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/outback-mate-soap"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "アウトバックメイト",
+          "price": null,
+          "img": "LUSH_OutbackMate_9a06db"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_OutbackMate_9a06db",
+      "modalImage": "LUSH_OutbackMate_9a06db",
+      "endDate": null,
+      "images": [
+        "LUSH_OutbackMate_9a06db"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 145,
+      "shop": "LUSH 果草力",
+      "category": "ヘアケア",
+      "tags": [],
+      "note": "ペパーミント配合のリキッドシャンプー。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/rehab-shampoo"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "果草力",
+          "price": null,
+          "img": "LUSH_Rehab_a8135a"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_Rehab_a8135a",
+      "modalImage": "LUSH_Rehab_a8135a",
+      "endDate": null,
+      "images": [
+        "LUSH_Rehab_a8135a"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 146,
+      "shop": "LUSH 現実頭皮",
+      "category": "ヘアケア",
+      "tags": [],
+      "note": "ペパーミントとスペアミント配合のスカルプトリートメント。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/roots-hair-treatment"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "現実頭皮",
+          "price": null,
+          "img": "LUSH_Roots_00092d"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_Roots_00092d",
+      "modalImage": "LUSH_Roots_00092d",
+      "endDate": null,
+      "images": [
+        "LUSH_Roots_00092d"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 147,
+      "shop": "LUSH マジッククリスタルズ",
+      "category": "ボディケア",
+      "tags": [],
+      "note": "メントールクリスタルとペパーミント、スペアミント配合のシャワースクラブ。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/magic-crystals-shower-scrub"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "マジッククリスタルズ",
+          "price": null,
+          "img": "LUSH_MagicCrystals_656455"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_MagicCrystals_656455",
+      "modalImage": "LUSH_MagicCrystals_656455",
+      "endDate": null,
+      "images": [
+        "LUSH_MagicCrystals_656455"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 148,
+      "shop": "LUSH ダーティ パフューム",
+      "category": "フレグランス",
+      "tags": [],
+      "note": "スペアミント基調のDirtyシリーズのパフューム。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/dirty-perfume"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "ダーティ パフューム",
+          "price": null,
+          "img": "LUSH_DirtyPerfume_668f4c"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_DirtyPerfume_668f4c",
+      "modalImage": "LUSH_DirtyPerfume_668f4c",
+      "endDate": null,
+      "images": [
+        "LUSH_DirtyPerfume_668f4c"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 149,
+      "shop": "LUSH ダーティ トゥースペーストタブ",
+      "category": "オーラルケア",
+      "tags": [],
+      "note": "スペアミント配合のトゥースペーストタブ。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/dirty-toothpaste-tabs"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "ダーティ トゥースペーストタブ",
+          "price": null,
+          "img": "LUSH_DirtyToothpaste_3c917d"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_DirtyToothpaste_3c917d",
+      "modalImage": "LUSH_DirtyToothpaste_3c917d",
+      "endDate": null,
+      "images": [
+        "LUSH_DirtyToothpaste_3c917d"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 150,
+      "shop": "LUSH ソルトウォータースーザー キューブ",
+      "category": "バスボム",
+      "tags": [],
+      "note": "ペパーミントとスペアミント配合の入浴料。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/salt-water-soother-epsom-salt-bath-bomb"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "ソルトウォータースーザー キューブ",
+          "price": null,
+          "img": "LUSH_SaltWaterSoother_e01364"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_SaltWaterSoother_e01364",
+      "modalImage": "LUSH_SaltWaterSoother_e01364",
+      "endDate": null,
+      "images": [
+        "LUSH_SaltWaterSoother_e01364"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 151,
+      "shop": "LUSH アフター MGマッサージバー",
+      "category": "ボディケア",
+      "tags": [],
+      "note": "ペパーミントとスペアミント配合のマッサージバー。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/after-massage-bar"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "アフター MGマッサージバー",
+          "price": null,
+          "img": "LUSH_AfterMG_b66216"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_AfterMG_b66216",
+      "modalImage": "LUSH_AfterMG_b66216",
+      "endDate": null,
+      "images": [
+        "LUSH_AfterMG_b66216"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 152,
+      "shop": "LUSH モーストリー",
+      "category": "スキンケア",
+      "tags": [],
+      "note": "ペパーミント配合の洗顔料。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/mostly-face-wash"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "モーストリー",
+          "price": null,
+          "img": "LUSH_Mostly_de5b57"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_Mostly_de5b57",
+      "modalImage": "LUSH_Mostly_de5b57",
+      "endDate": null,
+      "images": [
+        "LUSH_Mostly_de5b57"
+      ],
+      "checkedOn": "2026-12-16"
+    },
+    {
+      "id": 153,
+      "shop": "LUSH 火山マスク",
+      "category": "フットケア",
+      "tags": [],
+      "note": "メントール配合のフットマスク。公式オンラインストアと全国の店舗で販売中。",
+      "links": [
+        {
+          "type": "web",
+          "url": "https://www.lush.com/jp/ja/p/volcano-foot-mask"
+        }
+      ],
+      "until": null,
+      "area": null,
+      "mapQuery": "LUSH",
+      "imgPosition": "center 50%",
+      "menus": [
+        {
+          "name": "火山マスク",
+          "price": null,
+          "img": "LUSH_Volcano_342449"
+        }
+      ],
+      "tabs": [
+        "matou"
+      ],
+      "cardImage": "LUSH_Volcano_342449",
+      "modalImage": "LUSH_Volcano_342449",
+      "endDate": null,
+      "images": [
+        "LUSH_Volcano_342449"
+      ],
+      "checkedOn": "2026-12-16"
     }
   ],
   "collections": [
